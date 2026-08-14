@@ -10,9 +10,9 @@ series: Trinitatiszeit 2023
 summary: "Wenn du ein:e Prophet:in wärst, oder eine Apostel:in, einer, eine aus den vielen spannenden Bibelgeschichten -- wer wärst du dann? Und welche Botschaft würde man von dir über Gott hören?"
 source: pfarrplaner
 source_id: "380@www.pfarrplaner.de"
-cover: cover.
+cover: apostelinnen-und-propheten.jpg
 cover_alt: "Titelbild zur Predigt \"Apostelinnen und Propheten\"."
-audio: audio.mp3
+audio: apostelinnen-und-propheten.mp3
 audio_duration: "15:22"
 legacy_id: 380
 events:
